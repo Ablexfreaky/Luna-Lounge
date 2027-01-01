@@ -1,0 +1,1103 @@
+{
+"categories": [
+[
+"Breakfast",
+"🍳"
+],
+[
+"Sandwiches & Wraps",
+"🥪"
+],
+[
+"Pizza",
+"🍕"
+],
+[
+"Burgers",
+"🍔"
+],
+[
+"Fish",
+"🐟"
+],
+[
+"Chicken",
+"🍗"
+],
+[
+"Pasta",
+"🍝"
+],
+[
+"Penne",
+"🍜"
+],
+[
+"Rice",
+"🍚"
+],
+[
+"Salads",
+"🥗"
+],
+[
+"Soups",
+"🥣"
+],
+[
+"Traditional",
+"🥘"
+],
+[
+"Combos",
+"🍱"
+],
+[
+"Fasting Combos",
+"🥙"
+],
+[
+"Fasting Food",
+"🫓"
+],
+[
+"Juice & Shakes",
+"🥤"
+],
+[
+"Extras",
+"🧂"
+]
+],
+"items": [
+[
+"Quanta fir fir (ቆንጣ ፍርፍር)",
+0,
+700,
+"Tomato sauce, meat, garlic, onion, green pepper egg",
+0
+],
+[
+"Lamb Qonta firfir (ናይ ጤል ቆንጣ ፍርፍር)",
+0,
+750,
+"",
+0
+],
+[
+"Tibbs fir fir (ጥብሲ ፍርፍር)",
+0,
+700,
+"Beef, tomato sauce, onion, Injera green pepper",
+0
+],
+[
+"Meat fir fir (ስጋ ፍርፍር)",
+0,
+680,
+"Beef, tomato, onion, injera, green pepper",
+0
+],
+[
+"Scramble egg (እንቃቆሖ ፍርፍር)",
+0,
+350,
+"Egg, onion, tomato, bread, salad",
+0
+],
+[
+"Special omelet (ስፔሻል ኦሚሌት)",
+0,
+400,
+"Egg, onion, tomato, salad, cheese, meat",
+0
+],
+[
+"Cecebsa with honey (ጨጨብሳ ብ መዓር)",
+0,
+450,
+"flour, honey, spies, garlic, green paper, harpies",
+0
+],
+[
+"Cecebsa with Egg and honey (ጨጨብሳ ብመዓርን እንቋቁሖን)",
+0,
+500,
+"flour, honey, Egg, garlic, green paper, harpies, spies",
+0
+],
+[
+"Pan cake (ፓን ኬክ)",
+0,
+500,
+"flour, honey, pacing powder, sugar",
+0
+],
+[
+"Anjera firfir (እንጀራ ፍርፍር)",
+0,
+400,
+"Tomato sauce, garlic, onion, green pepper, Maj",
+0
+],
+[
+"Fatera with egg (ፋጤራ ብእንቋቁሖ)",
+0,
+550,
+"flour, egg, cheese, honey, herbs, meat",
+0
+],
+[
+"Fatera with honey (ፋጤራ ብመዓር)",
+0,
+500,
+"Flour, honey, cheese, herbs",
+0
+],
+[
+"Chibsi (ችብሲ)",
+0,
+350,
+"Potato, slat, vinegar",
+0
+],
+[
+"Shief Special beerk fast",
+0,
+700,
+"Scruple Egg, Quanta fir fir, Green paper, tomato, onion, bread, hearpic",
+0
+],
+[
+"Qicha Firfir",
+0,
+400,
+"Flour, tomato sauce, onion, Green paper, she no",
+0
+],
+[
+"Luna Special break fast",
+0,
+600,
+"Flour, tomato sauce, Egg, fruit, onion, Green paper, Maji",
+1
+],
+[
+"Tikuso",
+0,
+700,
+"Egg, meat, cheese, paper, onion, pasta, Maji, salt",
+0
+],
+[
+"Egg Sandwich with Meat",
+0,
+450,
+"Egg, meat, oil, garlic, Red paper, butter",
+0
+],
+[
+"Shef Egg Sandwuch",
+1,
+650,
+"Double Egg, bread), tomato, onion, green pepper, mayonnaises, chips, catchup, cheese ,slice beef ,salt, chips, catch up lettuce",
+0
+],
+[
+"Luna Special Egg Sandwich",
+1,
+450,
+"Egg, bread, tomatom, onion, green pepper,minoise,chips,catch up,cheese,slice beef, chips lettuce",
+1
+],
+[
+"Egg sandwich (እንቋቆሖ ሳንዱች)",
+1,
+350,
+"Egg, berad, tomatom, onion, green pepper,minoise,chips,catch up, chips, catch up lettuce",
+0
+],
+[
+"Vegetable sandwich( ኣትክልቲ ሳንዱች)",
+1,
+350,
+"Cabbage , bread, tomato, onion, green pepper, carrot, spinach, chips, catch up lettuce",
+0
+],
+[
+"Fasting እርጥብ",
+1,
+300,
+"Chpis , calli , suace, catchup , bread ,green paper, onion, tomato",
+0
+],
+[
+"Chicken sandwich( ችክን ሳንዱች)",
+1,
+650,
+"Chicken, bread, tomato, onion, green pepper, mayonnaise, Maji, chips, catch up lettuce",
+0
+],
+[
+"Club sandwich (ክለብ ሳንዱች)",
+1,
+700,
+"S,bread, tomato, onion, green pepper , lettuce, choose , boiled egg, mayonnaise, meat, chips catch up lettuce",
+0
+],
+[
+"Tuna Sandwich (ቱና ሳንዱች)",
+1,
+550,
+"Tuna, bread, mayonnaise, green paper, onion, tomato, chips, catch up lettuce",
+0
+],
+[
+"Beef Sandwich (ቢፍ ሳንዱች )",
+1,
+500,
+"Beef, bread, mayonnaise, green paper, onion, tomato, chips, catch up lettuce",
+0
+],
+[
+"wrap chicken (ራፕ ችክን)",
+1,
+700,
+"Chicken ,flour, Cheese,Egg, Onion , tomato ,garlic, oil, green paper ,chips, catch up",
+0
+],
+[
+"wrap beef (ራፕ ቢፍ)",
+1,
+650,
+"Beef, flour, Egg, Onion , tomato ,garlic, oil, green paper ,chips, catch up",
+0
+],
+[
+"wrap Vegetable(ራፕ ኣትክልት)",
+1,
+450,
+"Cabbage, ,possolia ,flour, carrot , spinach , onion , tomato , garlic, catch up,chips",
+0
+],
+[
+"luna louge special wrap (ሉና ላውንጅ ስፔሻል ራፕ)",
+1,
+800,
+"Chicken, beef, flour,cheese,Egg, Onion , tomato ,garlic, oil , chips, catch up",
+1
+],
+[
+"Shef Wrap (ሼፍ ራፕ)",
+1,
+900,
+"Chicken, beef, fish, chili sauce, hot sauce, red pepper, flaxseed oil, flour, cheese, egg, onion, tomato, garlic, oil, chips, ketchup",
+0
+],
+[
+"Luna Special Pizza(ሉና ስፔሻል ፒዛ)",
+2,
+800,
+"Chicken, tomato sauce, cheese, four, beef, tuna black olives egg, green paper, chili sauce onion, tomato, pizza dough, herbs",
+1
+],
+[
+"Special Pizza(ስፔሻል ፒዛ)",
+2,
+700,
+"tomato sauce, cheese, four, beef, black olives egg, green paper, chili sauce onion, pizza dough tomato, herbs",
+0
+],
+[
+"Luna tercishe pizza(ሉና ተርክሽ ፒዛ)",
+2,
+700,
+"Slice Beef , cheese , egg , Tomato sauce , pizza dough Onion ,thyme chili sauce",
+1
+],
+[
+"Luna calozonia pizza(ሉና ካሎዝንያ ፒዛ)",
+2,
+700,
+"Beef,Tomato sauce , thyme , chili sauce, cheese, pizza dough egg ,onion",
+1
+],
+[
+"VIP Pizza (ቪኣይፒ ፒዛ)",
+2,
+1200,
+"Chicken, tomato sauce, cheese, four, beef, tuna black olives egg, green paper, chili sauce onion, tomato, herbs, mushroom, Sweet corn, pizza dough, coca cola",
+0
+],
+[
+"Chief pizza (ሼፉ ፒዛ)",
+2,
+1000,
+"Chicken, beef tomato sauce, cheese,lflour, slice beef, black olives egg, green paper, chili sauce onion, tomato, herbs, mushroom, Sweet corn, pizza dough",
+0
+],
+[
+"Four Session Pizza(ፎር ሲዝን ፒዛ)",
+2,
+700,
+"Chicken, tuna, beef, pinapple, green paper, chili sauce onion, tomato, pizza dough, herbs",
+0
+],
+[
+"Chicken Pizza(ቺክን ፒዛ)",
+2,
+700,
+"Chicken , tomato sauce , mozzarella cheese fiour, green paper, chili sauce onion, tomato, pizza dough, herbs",
+0
+],
+[
+"Tuna Pizza (ቱና ፒዛ)",
+2,
+700,
+"Onion , cheese , tuna , olives, tomato sauce fiour, green paper, chili sauce onion, tomato, pizza dough, herbs",
+0
+],
+[
+"Beef Pizza(ቢፍ ፒዛ)",
+2,
+600,
+"Minced beef , tomato sauce , cheese fiour, green paper, chili sauce onion, tomato, pizza dough, herbs",
+0
+],
+[
+"Cheese Pizza( ቺዝ ፒዛ)",
+2,
+550,
+"tomato sauce, cheese , black olives fiour, green paper, chili sauce onion, tomato, pizza dough, herbs",
+0
+],
+[
+"Meat Bol pizza(ሚት ቦል ፒዛ)",
+2,
+700,
+"Meat , tomato sauce , cheese , egg",
+0
+],
+[
+"vegetarian pizza",
+2,
+600,
+"cheese, tomato sauce , flour, base , Vegetable ,carrot, herbs, sweet cornea, spinach",
+0
+],
+[
+"Fasting Pizza (ፋስቲንግ ፒዛ)",
+2,
+500,
+"Tomato sauce, flour, base , Vegetable ,carrot, herbs, sweet cornea, spinach",
+0
+],
+[
+"Mushroom pizza (መሽሩም ፒዛ)",
+2,
+650,
+"Mushroom, cheese, tomato sauce, black olive, green paper,tomato, onion, pizza dough, herbs",
+0
+],
+[
+"Pineapple pizza (ፒናፕል ፒዛ)",
+2,
+650,
+"Pineapple, cheese, tomato sauce, black olive, green paper, tomato, onion, pizza dough, herbs",
+0
+],
+[
+"Luna Tiripal burger (ሉና ትሪፒል በርገር)",
+3,
+900,
+"Beef, mayonnaise, lettuce, bread, cheese, French frice, egg, onion green paper, tomato, catchup",
+1
+],
+[
+"Luna Janbo burger (ሉና ጃምቦ በርገር)",
+3,
+1000,
+"Beef , mayonnaise, lettuce, bread , cheese slaice beef , French frice, egg, catchup, onion green paper, tomato",
+1
+],
+[
+"Luna Specal burger (ሉና ስፔሻል በርገር)",
+3,
+700,
+"Beef , egg, cheese , mayonnaise, French frice, catchup, onion green paper, tomato,lettuce",
+1
+],
+[
+"Luna burgess burger (ሉና በር ጋዝ በርገር)",
+3,
+750,
+"Beef , mayonnaise, cheese , French frice bread, catchup, onion green paper, tomato, lettuce",
+1
+],
+[
+"Shef burger (ሼፍ በርገር)",
+3,
+2000,
+"Chicken, fish, egg, beef, cheese, lettuce, slice beef onion, olive, tomato , green pepper mayonnaise , French frice",
+0
+],
+[
+"Chicken burger (ችክን በርገር)",
+3,
+700,
+"Chicken, mayonnaise, cheese,lettuce, bured , cheese, French frice, catchup",
+0
+],
+[
+"Beef burger (ቢፍ በርገር)",
+3,
+600,
+"Beef patty, lettuce, tomato, bun, French frice ,catchup, onion green paper, tomato, lettuce",
+0
+],
+[
+"Cheese burger (ቺዝ በርገር)",
+3,
+650,
+"Beef patty, lettuce, tomato, cheese, bun French frice",
+0
+],
+[
+"Tuna burger (ቱና በርገር)",
+3,
+680,
+"Tuna, cheese, lettuce, tomato, bun, French frice ,catchup, onion green paper, tomato, lettuce",
+0
+],
+[
+"Fasting burger (ፋስቲንግ በርገር)",
+3,
+500,
+"flour, Vegetable, cabbage, carrote, spinach, French frice, onion green paper, tomato, catchup lettuce",
+0
+],
+[
+"Fish culet(ፍሽ ኮቴሌት)",
+4,
+750,
+"Fish, oil, egg, bread, flour, garlic, rice, salad, bread onion",
+0
+],
+[
+"Fish goulash (ፍሽ ግላሽ)",
+4,
+700,
+"Fish, flour, onion, tomato, rice, salad bread",
+0
+],
+[
+"Grilled fish(ገርልድ ፍሽ)",
+4,
+750,
+"Fish, spice white, flour, oil , pepper , onion , rice , salad , bread",
+0
+],
+[
+"Faraydi fish",
+4,
+700,
+"Fish, spice white, flour, oil , pepper , onion , rice , salad , bread",
+0
+],
+[
+"Stir-fried Fish",
+4,
+700,
+"Cooked vegetable, Fish, flour, oil,garlic,onion,salad,rice,bread",
+0
+],
+[
+"Full Roasted chicken(ሙሉእ ደርሆ ብሮስትድ)",
+5,
+3400,
+"Whale chicken, herbs, garlic, roasted, salad, rice, bread, oil, onion, bbq sauce,boile egg",
+0
+],
+[
+"Half Roasted Chicken (ገርልድ ቺክን)",
+5,
+1800,
+"Marinated half chicken, grilled, salad rice bread ,oil herbs, bbq sauce, boile egg",
+0
+],
+[
+"Chicken permizo (ቺክን ፒራማዞ)",
+5,
+1500,
+"Chicken egg bread flour, herbs , oil , brad , salad cheese",
+0
+],
+[
+"Chicken leg grilled(ቺክን ሌግ)",
+5,
+1200,
+"Chickens leg, garlic pepper, onion, rice salad, bread,onion, maji, bbq sauce",
+0
+],
+[
+"Chicken breast",
+5,
+1100,
+"Chickens breast, garlic pepper, onion, rice salad, bread,onion, maji, bbq sauce",
+0
+],
+[
+"Chicken cotlet (ቺክን ኮተሌት)",
+5,
+1300,
+"Chicken,bread flour,Egg, garlic pepper, onion, rice salad, bread, onion, maji, bbq sauce",
+0
+],
+[
+"Spaghetti with tomato (ፓስታ ብ ቶማቶ)",
+6,
+400,
+"Pasta, tomato sauce, onion, herbs, garlic, green paper",
+0
+],
+[
+"Spaghetti with Vegetables (ፓስታ ብኣትክልት)",
+6,
+400,
+"pasta, Vegetable, onion, carrot, Spinach, Cabbage, garlic, green paper",
+0
+],
+[
+"Spaghetti with Meat (ፓስታ ብስጋ)",
+6,
+550,
+"pasta Tomato sauce, beef meat, herbs, garlic, green paper",
+0
+],
+[
+"Spaghetti with Carbonra ፓስታ ብ ካርባናራ",
+6,
+650,
+"Chicken Spaghetti, cream, cheese, Blok oil, garlic egg",
+0
+],
+[
+"Spaghetti with Chiken( ፓስታ ብደርሆ)",
+6,
+650,
+"pasta, Tomato sauce, Chicken , herbs, garlic,onion, , garlic, green paper",
+0
+],
+[
+"Spaghetti with Tuna (ፓስታ ብ ዓሳ)",
+6,
+630,
+"pasta Tomato sauce, Tuna, herbs, garlic,,green paper",
+0
+],
+[
+"Penne Primavera with tomato (መኮረኒ ብቲማቲም)",
+7,
+400,
+"macaroni, tomato sauce, onion, herbs",
+0
+],
+[
+"Penne Primavera with Vegetables(መኮረኒ ብኣትክልቲ)",
+7,
+400,
+"macaroni ,Vegetable , , onion, carrot, Spinach, Cabbage, garlic, green paper",
+0
+],
+[
+"Penne Primavera with Meat(መኮረኒ ብስጋ)",
+7,
+500,
+"macaroni Tomato sauce, meat Spaghetti herbs, garlic",
+0
+],
+[
+"Penne Primavera with Chicken(መኮረኒ ብደርሆ)",
+7,
+650,
+"macaroni Tomato sauce, Chicken , herbs, garlic,onion, , garlic, green paper",
+0
+],
+[
+"Penne Primavera with Tuna (መኮረኒ ብ ዓሳ)",
+7,
+630,
+"macaroni, Tomato sauce, Tuna , herbs, garlic,,green paper",
+0
+],
+[
+"Rice with tomato (ሩዝ ስጎ)",
+8,
+400,
+"Rice, tomato sauce, onion, herbs",
+0
+],
+[
+"Rice with Vegetables(ሩዝ ብኣትክልት)",
+8,
+400,
+"Rice sautéed seasonal Vegetable , onion",
+0
+],
+[
+"Rice with Meat(ሩዝ ብስጋ)",
+8,
+500,
+"Rice, meat Spaghetti herbs, garlic",
+0
+],
+[
+"Chicken with Rice(ሩዝ ብደርሆ)",
+8,
+650,
+"Chicken, rice, herbs, onion",
+0
+],
+[
+"Tuna with Rice(ሩዝ ብዓሳ)",
+8,
+630,
+"tuna, rice, herbs, onion",
+0
+],
+[
+"Chief Special Rice (ሼፍ ስፔሻል ሩዝ)",
+8,
+700,
+"Meat, chicken, Egg, vegetable, onion, rice, green paper",
+0
+],
+[
+"Chief Fruit Salad( ሼፍ ፍሩት ሳላድ)",
+9,
+600,
+"Salad, Avocado, Papaya, banana, mango, onion, tomato, garlic, green paper, vinegar, salt, bread",
+0
+],
+[
+"Mixed salad(ሚክሲድ ሳላድ)",
+9,
+400,
+"Lettuce, chill, tomato, onion, cabbage, oil, carrot",
+0
+],
+[
+"Chicken salad (ደርሆ ሳላድ)",
+9,
+700,
+"Chicken, lettuce, cheese, green pepper, mayonnaise, onion, carrot",
+0
+],
+[
+"Tuna salad (ቱና ሳላድ)",
+9,
+630,
+"Tuna, lettuce, tomato, green pepper, carrot",
+0
+],
+[
+"Luna Special salad (ሉና ስፔሻል ሳላድ)",
+9,
+750,
+"Egg,meat,mayonnaise,leuttce,chicken,carrot,onion,green paper,cabbage,Tuna black olive",
+1
+],
+[
+"Vegetable soup(ኣትክልቲ ሾርባ)",
+10,
+400,
+"Spinach, cabbage, carrot n onion, flour, garlic, bread, oil, potato,cream",
+0
+],
+[
+"Chicken soup(ደርሆ ሾርባ)",
+10,
+550,
+"Chicken, flour, cream, bread,onion,garlic",
+0
+],
+[
+"Fish soup (ዓሳ ሾርባ)",
+10,
+550,
+"fish, flour, cream, bread,onion,garlic",
+0
+],
+[
+"Beef soup",
+10,
+500,
+"beef, flour, cream, bread,onion,garlic",
+0
+],
+[
+"Lamb Tibs(ናይ ጤል ጥብሲ )",
+11,
+700,
+"Lamb , onion , green paper ,spice ,cooking oil , awaze , butter, soya light , Maji",
+0
+],
+[
+"Beef Fillet Tibs(ናይ ከፍቲ ጥብሲ)",
+11,
+650,
+"Fillet meat ,onion , green paper ,spice ,cooking oil , amaze , butter, soya light",
+0
+],
+[
+"Special Tibs(ስፔሻል ጥብሲ)",
+11,
+800,
+"Lamb , oil , onion , garlic , maj /knur, spinach ,egg , amaze, chili ,butter",
+0
+],
+[
+"Bozena shiro(ቦዘና ሽሮ)",
+11,
+550,
+"Meat , shiro r, tomato , onion , salt , garlic , spice , cooking , oil , she no leg",
+0
+],
+[
+"Dry Tibs(ደረቅ ጥብሲ)",
+11,
+750,
+"Beef , butter , onion, black pepper , salt , garlic , beriberi , oil , magi",
+0
+],
+[
+"Aspinachi tibs with meat(ቆስጣ ጥብሲ ብስጋ)",
+11,
+600,
+"Meat,, tomato , onion, magi , beriberi , garlic , spice , cooking , oil",
+0
+],
+[
+"Dulet (ድሎት)",
+11,
+550,
+"",
+0
+],
+[
+"Lamp Roasted ናይ ጤል ሮስትድ",
+11,
+1500,
+"",
+0
+],
+[
+"key wet (ቀይ ወጥ)",
+11,
+600,
+"",
+0
+],
+[
+"qiquil (ቅቅል)",
+11,
+550,
+"",
+0
+],
+[
+"kitfo(ክትፎ)",
+11,
+800,
+"",
+0
+],
+[
+"Shekila Lamp (ሸክላ ጤል)",
+11,
+1000,
+"",
+0
+],
+[
+"Gubet (ጉበት)",
+11,
+700,
+"",
+0
+],
+[
+"Luna Special Conbbo",
+12,
+3600,
+"Burger, chicken wrap ,. Margarita pizza, stick , tibs fish",
+1
+],
+[
+"Half special conbbo",
+12,
+1900,
+"Burger, Margarita pizza, stick , tibs fish",
+0
+],
+[
+"cheif special conbbo",
+12,
+2500,
+"Burger, wrap ,. stick , tibs, Quanta fir fir rice salad, Mango juice",
+0
+],
+[
+"Bbq conbbo",
+12,
+2400,
+"Roosted Chicken, egg bread beef Beef Fillet Tibs satchet, wrap",
+0
+],
+[
+"Luna Fasting conbbo",
+13,
+1500,
+"Spinach , salad, wrap, spaghetti with tomato , pizza souce rice , Shiro",
+1
+],
+[
+"Ana conbbo (ኣና ኮንቦ)",
+13,
+1100,
+"spinach , salad, , spagiett with tomato , Shiro bread",
+0
+],
+[
+"Kana conbbo(ቃና ኮንቦ)",
+13,
+1200,
+"Spinach , salad, penne , soup veg. sandwich, bread",
+0
+],
+[
+"Chief combo (ሼፍ ኮንቦ)",
+13,
+800,
+"Injera firfir,spinach,salad,Avocado,bread",
+0
+],
+[
+"Hamli tibs (ሓምሊ ጥብሲ )",
+14,
+400,
+"Hamli, Onion , tomato , magi, garlic ,green paper",
+0
+],
+[
+"Shiro-(ሽሮ)",
+14,
+400,
+"shiro,souce, Onion , tomato , magi, garlic ,green paper",
+0
+],
+[
+"Tegamino (ተጋሚኖ)",
+14,
+450,
+"Shro , Oil , maj , salt , garlic , spice totast",
+0
+],
+[
+"Sesam fitfit(ሰሊጥ ፍትፍት/ወጥ)",
+14,
+400,
+"Onion,garlic,green paper,sesam",
+0
+],
+[
+"Flax seed cook (ተልባ ፍትፍት/ ወጥ)",
+14,
+400,
+"Onion,garlic,green paper,flax seed",
+0
+],
+[
+"Shiro fitfit (ሽሮ ፍትፍት)",
+14,
+400,
+"Onion,garlic,green paper,shiro",
+0
+],
+[
+"Dekoko (ደቖቖ)",
+14,
+450,
+"Onion,garlic,green paper,dekoko, sheno,maji",
+0
+],
+[
+"Fasting Dulet (ናይ ፆም ዱለት)",
+14,
+400,
+"Sosi soya, Onion,garlic,green paper,,salad, oil, red paper",
+0
+],
+[
+"Fasting Tibsi (ናይ ፆም ጥብሲ)",
+14,
+450,
+"Sosi soya, Onion,garlic,green paper,,salad, sheno, oil, red paper",
+0
+],
+[
+"Aspinachi tibs (ቆስጣ ጥብሲ)",
+14,
+400,
+"spinach, tomato , onion, majii , beriberi , garlic , spice , cooking , oil",
+0
+],
+[
+"Cooked Veg (ዝበሰለ ኣትክልቲ)",
+14,
+550,
+"Cabbage, carrot,spinach, potato,maji,salt,garlic",
+0
+],
+[
+"Mango juice(ማንጎ ጁስ)",
+15,
+300,
+"",
+0
+],
+[
+"Avacodo juice(ኣቨካዶ ጁስ)",
+15,
+300,
+"",
+0
+],
+[
+"Papaya juice (ፓፓየ ጁስ)",
+15,
+300,
+"",
+0
+],
+[
+"Banana juice(ባናና ጁስ)",
+15,
+300,
+"",
+0
+],
+[
+"Mixed juice(ሚክሲድ ጁስ)",
+15,
+300,
+"",
+0
+],
+[
+"Milk shake(ሚልክ ሼክ)",
+15,
+400,
+"",
+0
+],
+[
+"Mango shake(ማንጎ ሼክ)",
+15,
+420,
+"",
+0
+],
+[
+"Special shake(ስፔሻል ሼክ )",
+15,
+500,
+"",
+0
+],
+[
+"Avacodo shake (ኣቨካዶ ሼክ)",
+15,
+420,
+"",
+0
+],
+[
+"Mixed shake(ሚክሲድ ሼክ)",
+15,
+420,
+"",
+0
+],
+[
+"Guava juice (ዘይትሁን ጁስ )",
+15,
+280,
+"",
+0
+],
+[
+"ፍሩት ሳላድ",
+15,
+500,
+"",
+0
+],
+[
+"ፍሩት ባንች",
+15,
+350,
+"",
+0
+],
+[
+"Cheese",
+16,
+100,
+"",
+0
+],
+[
+"Awaze",
+16,
+100,
+"",
+0
+],
+[
+"mayonnaise",
+16,
+0,
+"",
+0
+],
+[
+"Injera",
+16,
+100,
+"",
+0
+],
+[
+"Honey",
+16,
+0,
+"",
+0
+],
+[
+"bread",
+16,
+100,
+"",
+0
+],
+[
+"Catchup",
+16,
+0,
+"",
+0
+]
+]
+}
